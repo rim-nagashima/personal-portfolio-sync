@@ -1,4 +1,4 @@
-# Personal Portfolio Sync & Execution Engine
+# PersonalPortfolioSync
 
 A private, single-user utility built on the **cTrader Open API** to synchronize personal trading account metrics, monitor portfolio risk, and execute automated trading orders on my own accounts.
 
@@ -23,6 +23,12 @@ This application connects to cTrader trading servers via the Spotware Open API (
 ## Setup & Configuration
 
 1. Clone the repository:
-   ```bash
-   git clone [https://github.com/rim-nagashima/personal-portfolio-sync.git](https://github.com/rim-nagashima/personal-portfolio-sync.git)
-   cd personal-portfolio-sync
+```bash
+git clone https://github.com/rim-nagashima/personal-portfolio-sync.git
+cd personal-portfolio-sync
+```
+2. Install dependencies and configure local credentials:
+```bash
+pip install -r requirements.txt
+cp .env.example .env
+```
